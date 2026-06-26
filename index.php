@@ -26,11 +26,11 @@ if (isset($_POST['action'])) { // Kapag may laman ung action
 <html>
     <head>
         <title>Student Managment System</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../bootstrap.css" rel="stylesheet">
     </head>
     <body>
         
-        <div class="container">
+        <div class="container py-4">
             <h3>Student CRUD</h3>
         
             <form id="studentForm">
@@ -45,7 +45,7 @@ if (isset($_POST['action'])) { // Kapag may laman ung action
     </body>
 </html>
 
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="../../jquery.js"></script>
 
 <script>
 
